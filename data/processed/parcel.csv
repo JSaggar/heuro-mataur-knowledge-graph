@@ -1,0 +1,2 @@
+﻿parcel_id,khasra_no,khata_no,bhulekh_unique_code,village_code,area,area_unit,area_sq_m,land_category,fasli_year,land_revenue_inr,latitude,longitude,geometry_status,geometry_note
+P_118661_798,798,00155,1186610798000012,118661,0.025,hectare,250.0,1-क,1434,0.64,29.137756,77.71622,estimated,"village centroid from Heuro brief, not the plot boundary; BhuNaksha polygon not fetched"

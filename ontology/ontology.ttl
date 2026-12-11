@@ -1,0 +1,58 @@
+@prefix heuro: <https://example.org/heuro/ontology#> .
+@prefix rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------- Classes ----------------
+heuro:State              a owl:Class ; rdfs:label "State" .
+heuro:District           a owl:Class ; rdfs:label "District" .
+heuro:Tehsil             a owl:Class ; rdfs:label "Tehsil" .
+heuro:Village            a owl:Class ; rdfs:label "Village" .
+heuro:Parcel             a owl:Class ; rdfs:label "Parcel" .
+heuro:Khasra             a owl:Class ; rdfs:label "Khasra (plot number)" .
+heuro:Owner              a owl:Class ; rdfs:label "Owner" .
+heuro:Infrastructure     a owl:Class ; rdfs:label "Infrastructure" .
+heuro:Road               a owl:Class ; rdfs:subClassOf heuro:Infrastructure .
+heuro:RailwayLine        a owl:Class ; rdfs:subClassOf heuro:Infrastructure .
+heuro:RailwayStation     a owl:Class ; rdfs:subClassOf heuro:Infrastructure .
+heuro:WaterBody          a owl:Class ; rdfs:subClassOf heuro:Infrastructure .
+heuro:PowerSubstation    a owl:Class ; rdfs:subClassOf heuro:Infrastructure .
+heuro:ClimateObservation a owl:Class ; rdfs:label "Climate observation" .
+heuro:SatelliteImage     a owl:Class ; rdfs:label "Satellite image / EO product" .
+
+# ---------------- Relations ----------------
+heuro:owned_by                a owl:ObjectProperty ; rdfs:domain heuro:Parcel ; rdfs:range heuro:Owner .
+heuro:has_khasra              a owl:ObjectProperty ; rdfs:domain heuro:Parcel ; rdfs:range heuro:Khasra .
+heuro:located_in              a owl:ObjectProperty , owl:TransitiveProperty .
+heuro:near                    a owl:ObjectProperty ; rdfs:domain heuro:Parcel ; rdfs:range heuro:Infrastructure .
+heuro:has_climate_observation a owl:ObjectProperty ; rdfs:domain heuro:Parcel ; rdfs:range heuro:ClimateObservation .
+heuro:observed_in             a owl:ObjectProperty ; rdfs:domain heuro:Parcel ; rdfs:range heuro:SatelliteImage .
+heuro:guardian_of             a owl:ObjectProperty ; rdfs:domain heuro:Owner ; rdfs:range heuro:Owner .
+heuro:resides_in              a owl:ObjectProperty ; rdfs:domain heuro:Owner ; rdfs:range heuro:Village .
+
+# ---------------- Data properties ----------------
+heuro:code             a owl:DatatypeProperty ; rdfs:range xsd:string .
+heuro:area_ha          a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+heuro:share_fraction   a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Lives on the owned_by relationship (reified in the SQL kg_edge.properties)." .
+heuro:distance_m       a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Lives on the near relationship." .
+heuro:alt_name         a owl:DatatypeProperty ; rdfs:range xsd:string .
+heuro:geometry_status  a owl:DatatypeProperty ; rdfs:range xsd:string ;
+    rdfs:comment "verified | estimated | unknown" .
+
+# ---------------- A few instances (the full set is in PostgreSQL kg_node / kg_edge) ----------------
+heuro:STATE_09          a heuro:State    ; rdfs:label "Uttar Pradesh" ; heuro:code "09" .
+heuro:DISTRICT_138      a heuro:District ; rdfs:label "Meerut" ; heuro:code "138" ; heuro:located_in heuro:STATE_09 .
+heuro:TEHSIL_00732      a heuro:Tehsil   ; rdfs:label "Sardhana" ; heuro:code "00732" ; heuro:located_in heuro:DISTRICT_138 .
+heuro:VILLAGE_118661    a heuro:Village  ; rdfs:label "Mataur" , "मटौर"@hi ; heuro:code "118661" ;
+                        heuro:located_in heuro:TEHSIL_00732 .
+heuro:P_118661_798      a heuro:Parcel   ; heuro:area_ha 0.025 ; heuro:geometry_status "estimated" ;
+                        heuro:has_khasra heuro:KHASRA_118661_798 ; heuro:located_in heuro:VILLAGE_118661 ;
+                        heuro:near heuro:ROAD_NH334 , heuro:RAIL_STN_DRLA ;
+                        heuro:has_climate_observation heuro:NASA_POWER_2026_10 .
+heuro:KHASRA_118661_798 a heuro:Khasra   ; rdfs:label "798" .
+heuro:ROAD_NH334        a heuro:Road     ; rdfs:label "NH-334" ; heuro:alt_name "NH-58" .
+heuro:RAIL_STN_DRLA     a heuro:RailwayStation ; rdfs:label "Daurala" ; heuro:code "DRLA" .
+heuro:NASA_POWER_2026_10 a heuro:ClimateObservation ; rdfs:label "NASA POWER Oct 2026" .

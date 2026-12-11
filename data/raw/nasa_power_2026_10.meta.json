@@ -1,0 +1,6 @@
+{
+  "source": "NASA POWER",
+  "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,PRECTOTCORR,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.7162&latitude=29.1378&start=20261001&end=20261031&format=JSON",
+  "access_date": "2026-12-11T07:04:43.450287+00:00",
+  "http_status": 200
+}

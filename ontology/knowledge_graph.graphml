@@ -1,0 +1,464 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d37" for="edge" attr.name="distance_m" attr.type="string" />
+  <key id="d36" for="edge" attr.name="share_fraction" attr.type="string" />
+  <key id="d35" for="edge" attr.name="area_ha" attr.type="string" />
+  <key id="d34" for="edge" attr.name="share" attr.type="string" />
+  <key id="d33" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d32" for="node" attr.name="solar_kwh_m2_mean" attr.type="string" />
+  <key id="d31" for="node" attr.name="precip_mm_total" attr.type="string" />
+  <key id="d30" for="node" attr.name="missing_values" attr.type="string" />
+  <key id="d29" for="node" attr.name="temp_c_mean" attr.type="string" />
+  <key id="d28" for="node" attr.name="temp_c_min" attr.type="string" />
+  <key id="d27" for="node" attr.name="temp_c_max" attr.type="string" />
+  <key id="d26" for="node" attr.name="rainy_days" attr.type="string" />
+  <key id="d25" for="node" attr.name="source" attr.type="string" />
+  <key id="d24" for="node" attr.name="days" attr.type="string" />
+  <key id="d23" for="node" attr.name="alt_name" attr.type="string" />
+  <key id="d22" for="node" attr.name="osm_ids" attr.type="string" />
+  <key id="d21" for="node" attr.name="status" attr.type="string" />
+  <key id="d20" for="node" attr.name="name" attr.type="string" />
+  <key id="d19" for="node" attr.name="age_years" attr.type="string" />
+  <key id="d18" for="node" attr.name="owner_name_latin" attr.type="string" />
+  <key id="d17" for="node" attr.name="owner_type" attr.type="string" />
+  <key id="d16" for="node" attr.name="owner_name" attr.type="string" />
+  <key id="d15" for="node" attr.name="is_minor" attr.type="string" />
+  <key id="d14" for="node" attr.name="bhulekh_unique_code" attr.type="string" />
+  <key id="d13" for="node" attr.name="khasra_no" attr.type="string" />
+  <key id="d12" for="node" attr.name="geometry_status" attr.type="string" />
+  <key id="d11" for="node" attr.name="longitude" attr.type="string" />
+  <key id="d10" for="node" attr.name="area_unit" attr.type="string" />
+  <key id="d9" for="node" attr.name="latitude" attr.type="string" />
+  <key id="d8" for="node" attr.name="khata_no" attr.type="string" />
+  <key id="d7" for="node" attr.name="area" attr.type="string" />
+  <key id="d6" for="node" attr.name="census_area_ha" attr.type="string" />
+  <key id="d5" for="node" attr.name="pargana" attr.type="string" />
+  <key id="d4" for="node" attr.name="name_hi" attr.type="string" />
+  <key id="d3" for="node" attr.name="code" attr.type="string" />
+  <key id="d2" for="node" attr.name="label" attr.type="string" />
+  <key id="d1" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d0" for="graph" attr.name="name" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="STATE_09">
+      <data key="d1">State</data>
+      <data key="d2">Uttar Pradesh (09)</data>
+      <data key="d3">09</data>
+    </node>
+    <node id="DISTRICT_138">
+      <data key="d1">District</data>
+      <data key="d2">Meerut (138)</data>
+      <data key="d3">138</data>
+      <data key="d4">मेरठ</data>
+    </node>
+    <node id="TEHSIL_00732">
+      <data key="d1">Tehsil</data>
+      <data key="d2">Sardhana Tehsil (00732)</data>
+      <data key="d3">00732</data>
+      <data key="d4">सरधना</data>
+    </node>
+    <node id="VILLAGE_118661">
+      <data key="d1">Village</data>
+      <data key="d2">Village Mataur (118661)</data>
+      <data key="d3">118661</data>
+      <data key="d4">मटौर</data>
+      <data key="d5">Daurala</data>
+      <data key="d6">489.94</data>
+    </node>
+    <node id="P_118661_798">
+      <data key="d1">Parcel</data>
+      <data key="d2">Parcel P_118661_798</data>
+      <data key="d7">0.025</data>
+      <data key="d8">00155</data>
+      <data key="d9">29.137756</data>
+      <data key="d10">hectare</data>
+      <data key="d11">77.71622</data>
+      <data key="d12">estimated</data>
+    </node>
+    <node id="KHASRA_118661_798">
+      <data key="d1">Khasra</data>
+      <data key="d2">Khasra 798</data>
+      <data key="d13">798</data>
+      <data key="d14">1186610798000012</data>
+    </node>
+    <node id="OWNER_798_001">
+      <data key="d1">Owner</data>
+      <data key="d2">Ankit Chauhan</data>
+      <data key="d15">False</data>
+      <data key="d16">अंकित चौहान</data>
+      <data key="d17">individual</data>
+      <data key="d18">Ankit Chauhan</data>
+    </node>
+    <node id="OWNER_798_002">
+      <data key="d1">Owner</data>
+      <data key="d2">Ajit Singh</data>
+      <data key="d15">False</data>
+      <data key="d16">अजीत सिंह</data>
+      <data key="d17">individual</data>
+      <data key="d18">Ajit Singh</data>
+    </node>
+    <node id="OWNER_798_003">
+      <data key="d1">Owner</data>
+      <data key="d2">Avantika</data>
+      <data key="d15">True</data>
+      <data key="d19">8</data>
+      <data key="d16">अवंतिका</data>
+      <data key="d17">individual</data>
+      <data key="d18">Avantika</data>
+    </node>
+    <node id="OWNER_798_004">
+      <data key="d1">Owner</data>
+      <data key="d2">Chauhal Singh</data>
+      <data key="d15">False</data>
+      <data key="d16">चौहल सिंह</data>
+      <data key="d17">individual</data>
+      <data key="d18">Chauhal Singh</data>
+    </node>
+    <node id="OWNER_798_005">
+      <data key="d1">Owner</data>
+      <data key="d2">Jabar Singh</data>
+      <data key="d15">False</data>
+      <data key="d16">जबर सिंह</data>
+      <data key="d17">individual</data>
+      <data key="d18">Jabar Singh</data>
+    </node>
+    <node id="OWNER_798_006">
+      <data key="d1">Owner</data>
+      <data key="d2">Dipakshi Chauhan</data>
+      <data key="d15">False</data>
+      <data key="d16">दीपाक्षी चौहान</data>
+      <data key="d17">individual</data>
+      <data key="d18">Dipakshi Chauhan</data>
+    </node>
+    <node id="OWNER_798_007">
+      <data key="d1">Owner</data>
+      <data key="d2">Pushpendra</data>
+      <data key="d15">False</data>
+      <data key="d16">पुष्पेन्द्र</data>
+      <data key="d17">individual</data>
+      <data key="d18">Pushpendra</data>
+    </node>
+    <node id="OWNER_798_008">
+      <data key="d1">Owner</data>
+      <data key="d2">Bhup Singh</data>
+      <data key="d15">False</data>
+      <data key="d16">भूप सिंह</data>
+      <data key="d17">individual</data>
+      <data key="d18">Bhup Singh</data>
+    </node>
+    <node id="OWNER_798_009">
+      <data key="d1">Owner</data>
+      <data key="d2">Ran Singh</data>
+      <data key="d15">False</data>
+      <data key="d16">रण सिंह</data>
+      <data key="d17">individual</data>
+      <data key="d18">Ran Singh</data>
+    </node>
+    <node id="OWNER_798_010">
+      <data key="d1">Owner</data>
+      <data key="d2">Rajiv Kumar</data>
+      <data key="d15">False</data>
+      <data key="d16">राजीव कुमार</data>
+      <data key="d17">individual</data>
+      <data key="d18">Rajiv Kumar</data>
+    </node>
+    <node id="OWNER_798_011">
+      <data key="d1">Owner</data>
+      <data key="d2">Virendra Kumar Chauhan</data>
+      <data key="d15">False</data>
+      <data key="d16">विरेन्द्र कुमार चौहान</data>
+      <data key="d17">individual</data>
+      <data key="d18">Virendra Kumar Chauhan</data>
+    </node>
+    <node id="OWNER_798_012">
+      <data key="d1">Owner</data>
+      <data key="d2">Vedant</data>
+      <data key="d15">True</data>
+      <data key="d19">5</data>
+      <data key="d16">वेदांत</data>
+      <data key="d17">individual</data>
+      <data key="d18">Vedant</data>
+    </node>
+    <node id="OWNER_798_013">
+      <data key="d1">Owner</data>
+      <data key="d2">Anuradha Chauhan</data>
+      <data key="d15">False</data>
+      <data key="d16">अनुराधा चौहान</data>
+      <data key="d17">individual</data>
+      <data key="d18">Anuradha Chauhan</data>
+    </node>
+    <node id="OWNER_798_014">
+      <data key="d1">Owner</data>
+      <data key="d2">Brajbala</data>
+      <data key="d15">False</data>
+      <data key="d16">ब्रजबाला</data>
+      <data key="d17">individual</data>
+      <data key="d18">Brajbala</data>
+    </node>
+    <node id="OWNER_798_015">
+      <data key="d1">Owner</data>
+      <data key="d2">Shanti Devi</data>
+      <data key="d15">False</data>
+      <data key="d16">शान्ति देवी</data>
+      <data key="d17">individual</data>
+      <data key="d18">Shanti Devi</data>
+    </node>
+    <node id="OWNER_798_016">
+      <data key="d1">Owner</data>
+      <data key="d2">Sanjiv Chauhan</data>
+      <data key="d15">False</data>
+      <data key="d16">संजीव चौहान</data>
+      <data key="d17">individual</data>
+      <data key="d18">Sanjiv Chauhan</data>
+    </node>
+    <node id="ROAD_NH334">
+      <data key="d1">Road</data>
+      <data key="d2">NH-334 (alias: NH-58)</data>
+      <data key="d20">NH-334</data>
+      <data key="d21">verified (OSM)</data>
+      <data key="d22">way/105776161;way/105776163;way/105776149;way/105776126;way/105776127;way/105776147;way/511116623</data>
+      <data key="d23">NH-58</data>
+    </node>
+    <node id="RAIL_STN_DRLA">
+      <data key="d1">RailwayStation</data>
+      <data key="d2">Daurala (DRLA)</data>
+      <data key="d20">Daurala (DRLA)</data>
+      <data key="d21">verified (OSM)</data>
+      <data key="d22">node/6125521634</data>
+    </node>
+    <node id="RAIL_EDFC">
+      <data key="d1">RailwayLine</data>
+      <data key="d2">Eastern Dedicated Freight Corridor (alias: EDFC)</data>
+      <data key="d20">Eastern Dedicated Freight Corridor</data>
+      <data key="d21">verified (OSM)</data>
+      <data key="d22">way/1470016076;way/1470016078;way/1470016075;way/1470016079;way/1470016080;way/1470016074;way/1470016073;way/1307307560;way/1470016081;way/1470016091;way/1470016092;way/1470016072;way/1469763333;way/1469763332;way/1469763330;way/1317579099;way/1317579098</data>
+      <data key="d23">EDFC</data>
+    </node>
+    <node id="WATER_KALI_NADI">
+      <data key="d1">WaterBody</data>
+      <data key="d2">Kali Nadi</data>
+      <data key="d20">Kali Nadi</data>
+      <data key="d21">verified (OSM)</data>
+      <data key="d22">way/328702919</data>
+    </node>
+    <node id="WATER_CANAL_NEAREST">
+      <data key="d1">WaterBody</data>
+      <data key="d2">Unnamed irrigation canal (nearest mapped)</data>
+      <data key="d20">Unnamed irrigation canal (nearest mapped)</data>
+      <data key="d21">verified (OSM)</data>
+      <data key="d22">way/1470027812</data>
+    </node>
+    <node id="POWER_MATAUR_SS">
+      <data key="d1">PowerSubstation</data>
+      <data key="d2">Mataur substation</data>
+      <data key="d20">Mataur substation</data>
+      <data key="d21">verified (OSM)</data>
+      <data key="d22">way/105373531</data>
+    </node>
+    <node id="NASA_POWER_2026_10">
+      <data key="d1">ClimateObservation</data>
+      <data key="d2">NASA POWER Oct 2026</data>
+      <data key="d24">31</data>
+      <data key="d25">NASA POWER</data>
+      <data key="d26">16</data>
+      <data key="d27">25.79</data>
+      <data key="d28">20.91</data>
+      <data key="d29">23.58</data>
+      <data key="d30">0</data>
+      <data key="d31">58.76</data>
+      <data key="d32">4.388</data>
+    </node>
+    <edge source="DISTRICT_138" target="STATE_09" id="0">
+      <data key="d33">located_in</data>
+    </edge>
+    <edge source="TEHSIL_00732" target="DISTRICT_138" id="0">
+      <data key="d33">located_in</data>
+    </edge>
+    <edge source="VILLAGE_118661" target="TEHSIL_00732" id="0">
+      <data key="d33">located_in</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_001" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">4/250</data>
+      <data key="d35">0.0004</data>
+      <data key="d36">0.016</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_002" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">21/250</data>
+      <data key="d35">0.0021</data>
+      <data key="d36">0.084</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_003" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">2/250</data>
+      <data key="d35">0.0002</data>
+      <data key="d36">0.008</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_004" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">42/250</data>
+      <data key="d35">0.0042</data>
+      <data key="d36">0.168</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_005" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">21/250</data>
+      <data key="d35">0.0021</data>
+      <data key="d36">0.084</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_006" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">3/250</data>
+      <data key="d35">0.0003</data>
+      <data key="d36">0.012</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_007" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">20/250</data>
+      <data key="d35">0.002</data>
+      <data key="d36">0.08</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_008" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">10/250</data>
+      <data key="d35">0.001</data>
+      <data key="d36">0.04</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_009" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">10/250</data>
+      <data key="d35">0.001</data>
+      <data key="d36">0.04</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_010" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">21/250</data>
+      <data key="d35">0.0021</data>
+      <data key="d36">0.084</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_011" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">62/250</data>
+      <data key="d35">0.0062</data>
+      <data key="d36">0.248</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_012" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">2/250</data>
+      <data key="d35">0.0002</data>
+      <data key="d36">0.008</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_013" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">2/250</data>
+      <data key="d35">0.0002</data>
+      <data key="d36">0.008</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_014" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">4/250</data>
+      <data key="d35">0.0004</data>
+      <data key="d36">0.016</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_015" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">21/250</data>
+      <data key="d35">0.0021</data>
+      <data key="d36">0.084</data>
+    </edge>
+    <edge source="P_118661_798" target="OWNER_798_016" id="0">
+      <data key="d33">owned_by</data>
+      <data key="d34">5/250</data>
+      <data key="d35">0.0005</data>
+      <data key="d36">0.02</data>
+    </edge>
+    <edge source="P_118661_798" target="KHASRA_118661_798" id="0">
+      <data key="d33">has_khasra</data>
+    </edge>
+    <edge source="P_118661_798" target="VILLAGE_118661" id="0">
+      <data key="d33">located_in</data>
+    </edge>
+    <edge source="P_118661_798" target="POWER_MATAUR_SS" id="0">
+      <data key="d33">near</data>
+      <data key="d37">66</data>
+    </edge>
+    <edge source="P_118661_798" target="RAIL_EDFC" id="0">
+      <data key="d33">near</data>
+      <data key="d37">904</data>
+    </edge>
+    <edge source="P_118661_798" target="RAIL_STN_DRLA" id="0">
+      <data key="d33">near</data>
+      <data key="d37">1749</data>
+    </edge>
+    <edge source="P_118661_798" target="ROAD_NH334" id="0">
+      <data key="d33">near</data>
+      <data key="d37">251</data>
+    </edge>
+    <edge source="P_118661_798" target="WATER_CANAL_NEAREST" id="0">
+      <data key="d33">near</data>
+      <data key="d37">4019</data>
+    </edge>
+    <edge source="P_118661_798" target="WATER_KALI_NADI" id="0">
+      <data key="d33">near</data>
+      <data key="d37">2764</data>
+    </edge>
+    <edge source="P_118661_798" target="NASA_POWER_2026_10" id="0">
+      <data key="d33">has_climate_observation</data>
+    </edge>
+    <edge source="OWNER_798_001" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_002" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_003" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_004" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_005" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_006" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_007" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_008" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_009" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_010" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_011" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_012" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_013" target="OWNER_798_003" id="0">
+      <data key="d33">guardian_of</data>
+    </edge>
+    <edge source="OWNER_798_013" target="OWNER_798_012" id="0">
+      <data key="d33">guardian_of</data>
+    </edge>
+    <edge source="OWNER_798_013" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_014" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_015" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <edge source="OWNER_798_016" target="VILLAGE_118661" id="0">
+      <data key="d33">resides_in</data>
+    </edge>
+    <data key="d0">Knowledge graph for P_118661_798</data>
+  </graph>
+</graphml>

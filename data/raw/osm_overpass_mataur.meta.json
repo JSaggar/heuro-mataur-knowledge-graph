@@ -1,0 +1,8 @@
+{
+  "source": "OpenStreetMap via Overpass API",
+  "source_url": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:120];\n(\n  way(around:3000,29.137756,77.71622)[\"highway\"~\"^(motorway|trunk|primary)$\"];\n  way(around:3000,29.137756,77.71622)[\"railway\"=\"rail\"];\n  node(around:3000,29.137756,77.71622)[\"railway\"=\"station\"];\n  way(around:3000,29.137756,77.71622)[\"railway\"=\"station\"];\n  way(around:3000,29.137756,77.71622)[\"waterway\"~\"^(canal|drain|river)$\"];\n);\nout geom tags;",
+  "access_date": "2026-12-11T07:14:53.988585+00:00",
+  "http_status": 200,
+  "license": "ODbL 1.0 (c) OpenStreetMap contributors"
+}

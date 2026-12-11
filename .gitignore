@@ -1,0 +1,20 @@
+# secrets: never commit database passwords
+pgpass.conf
+.pgpass
+.env
+*.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Heuro's own brief: keep locally, don't redistribute
+docs/challenge_brief.pdf

@@ -1,0 +1,17 @@
+﻿owner_id,line_no,owner_type,honorific,owner_name,owner_name_script,owner_name_latin,relation_type,relation_name,relation_name_latin,is_minor,age_years,guardian_name,guardian_name_latin,guardian_owner_id,residence_raw,residence_village_code,owner_raw
+OWNER_798_001,1,individual,,अंकित चौहान,Devanagari,Ankit Chauhan,child_or_spouse_of,ब्रजभूषण,Brajbhushan,False,,,,,नि.ग्राम,118661,अंकित चौहान / ब्रजभूषण / नि.ग्राम
+OWNER_798_002,2,individual,,अजीत सिंह,Devanagari,Ajit Singh,child_or_spouse_of,सरदार सिंह,Sardar Singh,False,,,,,नि. ग्राम,118661,अजीत सिंह / सरदार सिंह / नि. ग्राम
+OWNER_798_003,3,individual,,अवंतिका,Devanagari,Avantika,child_or_spouse_of,संदीप चौहान,Sandip Chauhan,True,8,अनुराधा चौहान,Anuradha Chauhan,OWNER_798_013,मटौर,118661,अवंतिका नाबा0 आयु 8 वर्ष / संदीप चौहान सं0 श्रीमति अनुराधा चौहान माता स्वंय / मटौर
+OWNER_798_004,4,individual,,चौहल सिंह,Devanagari,Chauhal Singh,child_or_spouse_of,चरन सिंह,Charan Singh,False,,,,,ग्रामवासी,118661,चौहल सिंह / चरन सिंह / ग्रामवासी
+OWNER_798_005,5,individual,,जबर सिंह,Devanagari,Jabar Singh,child_or_spouse_of,राजेन्द्रपाल,Rajendrapal,False,,,,,ग्रामवासी,118661,जबर सिंह / राजेन्द्रपाल / ग्रामवासी
+OWNER_798_006,6,individual,,दीपाक्षी चौहान,Devanagari,Dipakshi Chauhan,daughter_of,ब्रजभूषण,Brajbhushan,False,,,,,नि.ग्राम,118661,दीपाक्षी चौहान / पुत्री ब्रजभूषण / नि.ग्राम
+OWNER_798_007,7,individual,,पुष्पेन्द्र,Devanagari,Pushpendra,child_or_spouse_of,राजेन्द्रपाल,Rajendrapal,False,,,,,ग्रामवासी,118661,पुष्पेन्द्र / राजेन्द्रपाल / ग्रामवासी
+OWNER_798_008,8,individual,,भूप सिंह,Devanagari,Bhup Singh,child_or_spouse_of,सलेकचन्द,Salekchand,False,,,,,ग्रामवासी,118661,भूप सिंह / सलेकचन्द / ग्रामवासी
+OWNER_798_009,9,individual,,रण सिंह,Devanagari,Ran Singh,child_or_spouse_of,सलेकचन्द,Salekchand,False,,,,,ग्रामवासी,118661,रण सिंह / सलेकचन्द / ग्रामवासी
+OWNER_798_010,10,individual,,राजीव कुमार,Devanagari,Rajiv Kumar,child_or_spouse_of,सरदार सिंह,Sardar Singh,False,,,,,नि. ग्राम,118661,राजीव कुमार / सरदार सिंह / नि. ग्राम
+OWNER_798_011,11,individual,,विरेन्द्र कुमार चौहान,Devanagari,Virendra Kumar Chauhan,child_or_spouse_of,सुखवीरसिंह,Sukhvirsingh,False,,,,,नि.ग्राम,118661,विरेन्द्र कुमार चौहान / सुखवीरसिंह / नि.ग्राम
+OWNER_798_012,12,individual,,वेदांत,Devanagari,Vedant,child_or_spouse_of,संदीप चौहान,Sandip Chauhan,True,5,अनुराधा चौहान,Anuradha Chauhan,OWNER_798_013,मटौर,118661,वेदांत नाबा0 आयु 5 वर्ष / संदीप चौहान सं0 श्रीमति अनुराधा चौहान माता स्वंय / मटौर
+OWNER_798_013,13,individual,Smt,अनुराधा चौहान,Devanagari,Anuradha Chauhan,child_or_spouse_of,संदीप चौहान,Sandip Chauhan,False,,,,,मटौर,118661,श्रीमति अनुराधा चौहान / संदीप चौहान / मटौर
+OWNER_798_014,14,individual,Smt,ब्रजबाला,Devanagari,Brajbala,child_or_spouse_of,ब्रजभूषण,Brajbhushan,False,,,,,नि.ग्राम,118661,श्रीमति ब्रजबाला / ब्रजभूषण / नि.ग्राम
+OWNER_798_015,15,individual,Smt,शान्ति देवी,Devanagari,Shanti Devi,child_or_spouse_of,सरदार सिंह,Sardar Singh,False,,,,,नि.ग्राम,118661,श्रीमति शान्ति देवी / सरदार सिंह / नि.ग्राम
+OWNER_798_016,16,individual,,संजीव चौहान,Devanagari,Sanjiv Chauhan,child_or_spouse_of,धर्मपाल,Dharmapal,False,,,,,मटौर,118661,संजीव चौहान / धर्मपाल / मटौर

@@ -1,0 +1,16 @@
+{
+  "source": "UP Bhulekh (khatauni extract, current fasli year 1434)",
+  "source_url": "https://upbhulekh.gov.in/",
+  "derived_from": "data/raw/bhulekh_khatauni_798.pdf (page 1, owner table)",
+  "access_date": "2026-12-11T07:13:51Z",
+  "note": "manually transcribed from image-only PDF; verify against PDF. Jas to spot-check 2-3 rows.",
+  "header_facts": {
+    "khata_no": "00155",
+    "khasra_no": "798",
+    "gata_unique_code": "1186610798000012",
+    "total_area_raw": "0.025000 हे0",
+    "land_category": "1-क",
+    "fasli_year": "1434 (01 Jul 2026 - 30 Jun 2027)",
+    "land_revenue_raw": "0.64"
+  }
+}

@@ -1,0 +1,4 @@
+# Raw source files must stay byte-for-byte identical: no line-ending conversion
+data/raw/** -text
+*.pdf binary
+*.png binary

@@ -1,0 +1,8 @@
+{
+  "source": "OpenStreetMap via Overpass API",
+  "source_url": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:180];\n(\n  way(around:8000,29.137756,77.71622)[\"waterway\"~\"^(canal|ditch|drain|river)$\"];\n  relation(around:8000,29.137756,77.71622)[\"waterway\"~\"^(canal|ditch|drain|river)$\"];\n  nwr(around:8000,29.137756,77.71622)[\"name\"~\"Mataur|Daurala|Ganga|distributary|rajbaha\",i];\n);\nout geom tags;",
+  "access_date": "2026-12-11T07:16:47.034738+00:00",
+  "http_status": 200,
+  "license": "ODbL 1.0 (c) OpenStreetMap contributors"
+}
