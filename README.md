@@ -58,7 +58,7 @@ All rules are listed with examples in [`docs/normalization_rules.md`](docs/norma
 
 | Item | Label | Why |
 |---|---|---|
-| Owners, shares, khata, area of Khasra 798 | **verified** (source document), **hand-transcribed** | Typed from the image-only PDF. Spot-check against the PDF |
+| Owners, shares, khata, area of Khasra 798 | **verified** (source document), **hand-transcribed** | Typed from the image-only PDF. Spot-check against the PDF. Owner names are public record on UP Bhulekh |
 | Owner Latin names | **estimated** | Rule-based transliteration, not an official spelling |
 | Parcel location (29.137756, 77.716220) | **estimated** | Village centroid from the brief. The plot boundary is not available (BhuNaksha 403) |
 | Distances to infrastructure | **estimated** | Straight-line distance from the centroid, not from the plot boundary |
@@ -115,7 +115,7 @@ outputs/           answers.md (generated)
 
 ## 8. How I built this
 
-I built this project together with Claude (Anthropic's AI assistant). Claude wrote most of the code and walked me through how each part works. I then rewrote the climate-cleaning script (`scripts/clean_climate.py`) myself to make sure I understood it. I also did the hands-on parts: I navigated UP Bhulekh to find khasra 798 and download the land record, reviewed the outputs, and made the key decisions (skipping PostGIS when Windows security blocked it, and keeping the repo private because it contains real people's names).
+I built this project together with Claude (Anthropic's AI assistant). Claude wrote most of the code and walked me through how each part works. I then rewrote the climate-cleaning script (`scripts/clean_climate.py`) myself to make sure I understood it. I also did the hands-on parts: I navigated UP Bhulekh to find khasra 798 and download the land record, reviewed the outputs, and made the key decisions (skipping PostGIS when Windows security blocked it).
 
 **What I learned:** cleaning messy real-world data (Devanagari names, fractional land shares, highway aliases, NASA's -999 missing values), tracking provenance, designing linked tables, distance queries in SQL, and how an ontology and knowledge graph differ from flat tables.
 
