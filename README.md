@@ -115,7 +115,7 @@ outputs/           answers.md (generated)
 
 ## 8. How I built this
 
-I built this project together with Claude (Anthropic's AI assistant). Claude wrote most of the code and walked me through how each part works. I then rewrote the climate-cleaning script (`scripts/clean_climate.py`) myself to make sure I understood it. I also did the hands-on parts: I navigated UP Bhulekh to find khasra 798 and download the land record, checked the transcribed owner data against the original, and made the key decisions (skipping PostGIS when Windows security blocked it, and keeping the repo private because it contains real people's names).
+I built this project together with Claude (Anthropic's AI assistant). Claude wrote most of the code and walked me through how each part works. I then rewrote the climate-cleaning script (`scripts/clean_climate.py`) myself to make sure I understood it. I also did the hands-on parts: I navigated UP Bhulekh to find khasra 798 and download the land record, reviewed the outputs, and made the key decisions (skipping PostGIS when Windows security blocked it, and keeping the repo private because it contains real people's names).
 
 **What I learned:** cleaning messy real-world data (Devanagari names, fractional land shares, highway aliases, NASA's -999 missing values), tracking provenance, designing linked tables, distance queries in SQL, and how an ontology and knowledge graph differ from flat tables.
 
