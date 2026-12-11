@@ -106,13 +106,17 @@ python scripts/answer_questions.py # outputs/answers.md
 ```
 data/raw/          untouched API responses, khatauni PDF, hand transcription, *.meta.json
 data/processed/    normalized CSVs (one per table, plus provenance.csv)
-scripts/           fetch_*, normalize, load_db, export_graph, answer_questions, db helper
+scripts/           fetch_*, normalize, load_db, export_graph, answer_questions, db helper, clean_climate (my standalone rewrite, see §8)
 sql/               01_schema.sql, 02_build_graph.sql, 03_questions.sql
 ontology/          ontology.md, ontology.ttl, knowledge_graph.graphml/.png
 docs/              normalization_rules.md
 outputs/           answers.md (generated)
 ```
 
-## 8. Use of AI
+## 8. How I built this
 
-This project was built with help from **Claude (Anthropic)**, an AI assistant used for planning, writing the Python/SQL code and documentation, and navigating the data portals. I directed the work, did the manual Bhulekh download, set up PostgreSQL, and reviewed the outputs. All data comes from the sources listed above. Nothing was invented, and gaps are labelled as unknown.
+I built this project together with Claude (Anthropic's AI assistant). Claude wrote most of the code and walked me through how each part works. I then rewrote the climate-cleaning script (`scripts/clean_climate.py`) myself to make sure I understood it. I also did the hands-on parts: I navigated UP Bhulekh to find khasra 798 and download the land record, checked the transcribed owner data against the original, and made the key decisions (skipping PostGIS when Windows security blocked it, and keeping the repo private because it contains real people's names).
+
+**What I learned:** cleaning messy real-world data (Devanagari names, fractional land shares, highway aliases, NASA's -999 missing values), tracking provenance, designing linked tables, distance queries in SQL, and how an ontology and knowledge graph differ from flat tables.
+
+`scripts/clean_climate.py` is my standalone rewrite of the climate step in `normalize.py`. It is not part of the pipeline: it writes `data/processed/climate_observation_jas.csv`, and it reproduces the same climate numbers (average 23.6 °C, total rain 58.8 mm for October 2026). Run it from inside `scripts/`: `cd scripts && python clean_climate.py`.
